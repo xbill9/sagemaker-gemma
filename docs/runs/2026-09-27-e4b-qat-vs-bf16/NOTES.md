@@ -102,6 +102,10 @@ deleted 20:58:37Z. Each endpoint ran on a different physical instance. One
 deployment of each; neither has been re-measured. All three US regions
 showed no gemma endpoints after the run.
 
+## Next
+
+12B is next: the same full size vs QAT comparison, after E2B and E4B.
+
 ## Files
 
 - `run.sh`, `run.log` — driver and its output; `watchdog.sh`,
